@@ -2,6 +2,14 @@
 
 A glowing canvas particle system with live physics controls, connections and bursts.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Particle count, speed, size, hue spread and gravity controls
